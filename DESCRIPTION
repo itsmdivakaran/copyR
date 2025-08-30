@@ -1,0 +1,34 @@
+Package: copyR
+Type: Package
+Title: Cross-Platform Clipboard Copy for Text, Tables, and Images
+Version: 0.1.0
+Authors@R: c(
+    person(given = "Mahesh", family = "Divakaran",
+           email = "itsmdivakaran@gmail.com", 
+           role = c("aut","cre"),
+           comment = c(ORCID = "0000-0002-3488-0857")),
+    person(given = "Jayalekshmi", family = "Sreekumar",
+           email = "jayalekshmi1408@gmail.com", 
+           role = "aut",
+           comment = c(ORCID = "0009-0000-7477-949X")),
+    person(given = "Rasin", family = "R S",
+           email = "rasinrs@gmail.com", 
+           role = "aut",
+           comment = c(ORCID = "0000-0002-8393-5869")))
+Description: A single function, copy(), that copies arbitrary 'R' output to the
+            clipboard on 'macOS', 'Windows', and 'Linux'. Supports plain text, tables/data
+            frames (as 'TSV' so they paste as proper tables), and images/plots (PNG).
+            Internally uses native mechanisms; 'pbcopy'/ 'AppleScript' on 'macOS', 'Windows
+            .NET' Clipboard via 'PowerShell', and 'xclip' or 'xsel' on 'Linux'.
+License: MIT + file LICENSE
+Language: en-US
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: utils, grDevices, graphics
+Suggests: 
+    clipr,
+    ggplot2,
+    testthat (>= 3.0.0)
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Config/testthat/edition: 3
